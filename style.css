@@ -1,0 +1,526 @@
+*{ 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box;
+} 
+
+.nav{ 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 10px 70px;
+} 
+
+.nav .nav-body li{  
+    display: inline; 
+    font-size: 20px;
+    margin-right: 20px;
+} 
+
+.nav .nav-body li a{ 
+    text-decoration: none; 
+    color: #075225;
+} 
+
+.nav .nav-body li a:hover{ 
+    color: black; 
+    font-size: large;
+} 
+
+.header{ 
+    display: flex; 
+    justify-content:space-between; 
+    align-items: center; 
+    padding: 20px 50px;
+} 
+
+.header-text h4{ 
+    margin-bottom: 10px;
+}
+
+.header-text h2{ 
+    width: 600px;
+    font-size: 78px;
+}  
+
+.ex-img{
+    display: flex;
+    align-items: center;
+} 
+
+.ex-img img{ 
+    width: 30px;
+}
+
+
+.header-text .btn{  
+    display: flex; 
+    align-items: center;
+    color: white;
+    background-color: #075225; 
+    padding: 10px; 
+    margin-top: 20px; 
+    margin-left: 20px;
+} 
+
+.header .img{ 
+    width: 600px; 
+    height: 450px;
+}  
+
+.article{ 
+    display: flex; 
+    justify-content: space-around; 
+    align-items: center; 
+    background-color: #075225; 
+    padding: 30px 50px;
+} 
+
+.article .article-text{ 
+    color: white; 
+    line-height: 1.5; 
+    margin-bottom: 30px;
+}  
+
+.article .article-text img{ 
+    margin-left: 80px;
+}
+
+.article .article-text h3{ 
+    margin-left: 30px; 
+    margin-bottom: 10px; 
+    font-size: 25px;
+}
+
+.article .article-text p{ 
+    width: 300px;
+}  
+
+.figure{ 
+    display: flex; 
+    justify-content: space-around; 
+    align-items: center; 
+    margin: 30px 20px;
+} 
+
+.figure h2{ 
+    width: 700px; 
+    font-size: 70px
+} 
+
+.figure .figure-text{ 
+     width: 330px; 
+     line-height: 1.8;
+} 
+
+.figure .figure-text .btn{ 
+    display: flex; 
+    align-items: center; 
+    background-color: #075225; 
+    color: white;
+    width: 130px; 
+    margin-top: 15px;
+    padding: 7px;
+} 
+
+.figure-text .arrow-outward{ 
+    color: white;
+} 
+
+.hero{ 
+    display: grid; 
+    grid-template-columns: 1fr 1fr 1fr; 
+    background-color: rgb(237, 244, 243);  
+    gap: 20px;
+    padding: 20px 60px;
+} 
+
+.hero .hero-section{ 
+    margin-left: 10px; 
+    background-color: rgb(253, 255, 255); 
+    border-radius: 10px; 
+    line-height: 1.5; 
+    padding-top: 30px; 
+    padding-left: 30px;  
+    padding-bottom: 50px; 
+    border: 0.5px solid rgb(177, 169, 169);
+} 
+
+.hero-section:hover{ 
+    transition: ease-in 0.9s; 
+    transform: scale(1.02);
+}
+
+.hero .hero-section p{ 
+    width: 290px;
+} 
+
+.hero-section .learn{ 
+    margin-top: 40px;
+} 
+
+.figcaption{ 
+    padding: 60px;
+} 
+
+.figcaption-section{ 
+    display: flex; 
+    align-items: center;
+    gap: 40px;
+}  
+
+.figcaption-head{ 
+    width: 50%;
+}  
+
+.figcaption-head .img{ 
+    margin-left: 40%; 
+    margin-bottom: 15px;
+}
+
+.figcaption-head h2{ 
+    font-size: 32px; 
+    margin-left: 25%;
+    margin-bottom: 10px;
+} 
+
+.subtitle{ 
+    color: #666; 
+    margin-bottom: 30px;
+} 
+
+.figcaption-body{ 
+    display: flex; 
+    gap: 20px; 
+    margin-bottom: 20px;
+} 
+
+input, textarea{ 
+    width: 100%; 
+    padding: 12px; 
+    border-radius: 6px;
+    border: 1px solid black; 
+    font-size: 16px;
+} 
+
+textarea{ 
+    height: 120px; 
+    margin-bottom: 20px;
+} 
+
+.btn-appoint{ 
+    background-color: #075225;
+    color: white; 
+    border: none; 
+    padding: 16px 24px; 
+    border-radius: 6px; 
+    font-size: 16px; 
+}
+
+.img-section{ 
+    width: 60%;
+} 
+
+.img-section img{ 
+    margin-left: 45px;
+    width: 100%; 
+} 
+
+.test{ 
+    background-color: #075225; 
+    padding: 60px 40px; 
+    color: white;
+} 
+
+.test h2{ 
+    font-size: 32px; 
+    margin-bottom: 5px;
+} 
+
+.word{ 
+    margin-bottom: 10px; 
+    color: rgb(236, 232, 232);
+} 
+
+.test-head{ 
+    display: flex; 
+    gap: 30px; 
+    /* flex-wrap: wrap; */
+} 
+
+.img-stars{ 
+    display: flex; 
+    justify-content: space-between;
+} 
+
+.test-head{ 
+    /* background-color: white;  */
+    color: #333; 
+    padding: 25px; 
+    border-radius: 10px;
+} 
+
+.test-head .img{ 
+    width: 90px; 
+    height: 90px;
+} 
+
+.test-head h3{ 
+    margin: 10px 0; 
+} 
+
+.test-head p{ 
+    line-height: 1.5;
+} 
+
+.test-body{ 
+    background-color: white; 
+    padding: 20px 30px; 
+    border-radius: 8px;
+} 
+
+.test-body p{ 
+    width: 300px;
+} 
+
+.remote .tips{ 
+    margin-top: 20px;
+    margin-left: 38%; 
+    font-size: 30px;
+} 
+
+.remote .tips-img{  
+    margin-top: 10px;
+    margin-left: 43%;
+} 
+
+.remote .tips-p{ 
+    margin-left: 30%; 
+    margin-top: 15px; 
+    font-size: 20px;
+}
+
+.remote-head{ 
+    display: flex; 
+    justify-content: space-around; 
+    margin: 20px 50px; 
+    gap: 45px; 
+}  
+
+.remote-body{ 
+    border: 1px solid rgb(209, 201, 201);
+} 
+
+.remote-head .blog-img{ 
+    width: 350px; 
+    height: 300px;
+}  
+
+.sub{  
+    display: flex; 
+    align-items: center; 
+    color: #075225; 
+    margin: 10px 20px; 
+    font-size: 25px; 
+    gap: 10px;
+} 
+
+.sub1{ 
+    color: black; 
+    font-size: 15px;
+}
+
+.remote-body h2{ 
+    padding: 10px 20px;
+    font-size: 38px;
+} 
+
+.remote-body p{  
+    padding: 10px 20px;
+    width: 260px; 
+    line-height: 1.5;
+} 
+
+.btn-img{ 
+    display: flex; 
+    align-items: center; 
+    border: none; 
+    background-color: white; 
+    color: #075225; 
+    font-size: 20px; 
+    margin-top: 40px;
+    margin-left: 20px; 
+    margin-bottom: 20px;
+} 
+
+.btn-view{ 
+    display: flex; 
+    align-items: center;
+    width: 150px;
+    background-color: #075225; 
+    color: white;
+    padding: 7px;
+    margin: 30px 600px; 
+    font-size: 20px; 
+    gap: 10px;
+} 
+
+.footer{  
+    background-color: #075225; 
+    color: white; 
+    padding-bottom: 30px;
+} 
+
+.footer-head{ 
+    display: flex; 
+    justify-content: space-around; 
+    align-items: center; 
+    line-height: 1.8; 
+    padding: 20px 30px;
+}  
+
+.footer-head h3{ 
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.footer-head ul li{ 
+    list-style: none;
+} 
+
+/* .fab{ 
+    display: flex;
+} */  
+/* .// */
+
+
+
+@media screen and (max-width:850px) {
+    .nav .nav-body{ 
+        display: none;
+    } 
+
+    .header{ 
+        flex-direction: column;
+    } 
+
+    .header .header-text h2{ 
+        width: 370px;
+        font-size: 48px;
+    } 
+
+    .header .img{ 
+        width: 380px; 
+        height: 330px;
+    } 
+
+    .article{ 
+        flex-direction: column;  
+        margin-top: 20px;
+    } 
+
+    .article .article-text{ 
+        margin-top: 50px;
+    } 
+
+    .figure{ 
+        flex-direction: column;
+    } 
+
+    .figure h2{ 
+        width: 400px;
+        font-size: 50px; 
+        margin-top: 20px;
+        margin-left: 30px; 
+        margin-bottom: 10px;
+    } 
+
+    .hero{ 
+        grid-template-columns: 1fr; 
+        padding-left: 10px;
+    } 
+
+    /* .hero .hero-section{ 
+        padding-right: 20px;
+        margin-right: 20px;
+    }  */
+
+    .figcaption{ 
+        padding: 20px 15px;
+    }
+
+    .figcaption-section{ 
+        flex-direction: column;
+    }  
+
+    .figcaption-head{ 
+        margin-right: 190px;
+    } 
+
+    .figcaption-body{ 
+        display: block;  
+        width: 100%;
+    }
+
+    .figcaption-head h2{  
+        margin-top: 30px;
+        margin-left: 0; 
+        margin-right: 30px;
+        width: 300px;
+        font-size: 30px;
+    } 
+
+    .subtitle{ 
+        width: 350px;
+    } 
+
+    input, textarea{ 
+        width: 190%; 
+        margin-bottom: 20px;
+    } 
+
+    .img-section{ 
+        width: 100%;
+    } 
+
+    .img-section img{ 
+        margin-left: 0; 
+        margin-right: 40px;
+        width: 95%;
+    } 
+
+    .test-head{ 
+        flex-direction: column; 
+    } 
+
+    .test-head .test-body p{ 
+        width: 230px;
+    } 
+
+    .remote-head{ 
+        flex-direction: column;
+    } 
+
+    .remote-head .blog-img{ 
+        width: 289px;
+    } 
+
+    .remote .tips{ 
+        margin-left: 50px;
+    } 
+
+    .remote .tips-img{ 
+        margin-left: 30%;
+    } 
+
+    .remote .tips-p{ 
+        margin-left: 13%; 
+        margin-bottom: 30px;
+    } 
+
+    .footer-head{ 
+        flex-direction: column; 
+        margin-right: 130px;
+    }  
+
+}
